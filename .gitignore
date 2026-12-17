@@ -2,8 +2,9 @@
 .venv/
 .env
 
-# Python cache
+# Cache files
 __pycache__/
+.ruff_cache/
 
 # data
 /data
