@@ -20,3 +20,37 @@ build-backend = "uv_build"
 dev = [
     "ruff>=0.17.7",
 ]
+
+[tool.ruff]
+line-length = 88
+indent-width = 4
+
+target-version = "py313"
+
+[tool.ruff.lint]
+select = [
+    "F",    # pyflakes
+    "E",    # pycodestyle errors
+    "W",    # pycodestyle warnings
+    "I",    # isort imports
+    "B",    # flake8-bugbear
+    "SIM",  # flake8-simplify
+    "DTZ",  # time zone searcher
+    "UP",   # pyupgrade
+    "N",    # correct namings
+    "RUF",  # ruff specific
+]
+ignore = []
+
+fixable = ["ALL"]
+unfixable = []
+
+[tool.ruff.format]
+quote-style = "double"
+
+indent-style = "space"
+
+skip-magic-trailing-comma = false
+
+docstring-code-format = true
+docstring-code-line-length = "dynamic"
