@@ -1,6 +1,6 @@
 import pytest
 
-from src.trade_bot import main
+from trade_bot import main
 
 
 def test_main(capsys: pytest.CaptureFixture[str]):
