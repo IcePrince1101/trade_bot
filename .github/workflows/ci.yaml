@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: clone repo
-        uses: ./.github/actions/clone_repo
+        uses: actions/checkout@v7
       - name: install dependencies
         uses: ./.github/actions/install_deps
       - name: run ruff check
@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: clone repo
-        uses: ./.github/actions/clone_repo
+        uses: actions/checkout@v7
       - name: install dependencies
         uses: ./.github/actions/install_deps
       - name: run ruff format
@@ -38,7 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: clone repo
-        uses: ./.github/actions/clone_repo
+        uses: actions/checkout@v7
       - name: install dependencies
         uses: ./.github/actions/install_deps
       - name: run tests
