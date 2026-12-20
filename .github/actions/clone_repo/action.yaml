@@ -1,0 +1,8 @@
+name: clone repo
+description: small step for clone repository (one version of actions/checkout without many uses in each job)
+
+runs:
+  using: composite
+  steps:
+    - name: clone repo
+      uses: actions/checkout@v7

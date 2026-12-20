@@ -1,0 +1,14 @@
+name: Setup environment & install dependencies
+description: Install uv and dependencies with uv.
+
+runs:
+  using: composite
+  steps:
+    - name: setup uv
+      uses: astral-sh/setup-uv@v10
+      with:
+        enable-cache: true
+
+    - name: install dependencies
+      shell: bash
+      run: uv sync --frozen
