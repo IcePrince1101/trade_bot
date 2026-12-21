@@ -7,7 +7,9 @@ authors = [
     { name = "Nikolai Rudenko" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pydantic-settings>=2.16.4",
+]
 
 [project.scripts]
 trade-bot = "trade_bot:main"
