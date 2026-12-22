@@ -56,7 +56,8 @@ class Settings(BaseSettings):
                 raise ValueError(f"Wrong format for symbol: {el}")
 
             base, quote = el.split("/")
-            if base.strip() == "" or quote.strip() == "":
+            base, quote = base.strip(), quote.strip()
+            if base == "" or quote == "":
                 raise ValueError(f"Wrong format for symbol: {el}")
 
             if el not in symbols:
@@ -75,7 +76,7 @@ class Settings(BaseSettings):
         return self
 
     def get_config_string(self) -> str:
-        res = str(
+        res = (
             f"MODE = {self.mode}\n"
             f"BYBIT_API_KEY = {
                 self.bybit_api_key if self.bybit_api_key else 'NO KEY'
