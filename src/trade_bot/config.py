@@ -87,3 +87,8 @@ class Settings(BaseSettings):
             f"TIMEFRAME = {self.timeframe}\n"
         )
         return res
+
+
+if __name__ == "__main__":
+    settings = Settings()
+    print(settings.get_config_string())
