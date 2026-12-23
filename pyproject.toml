@@ -1,7 +1,7 @@
 [project]
 name = "trade-bot"
 version = "0.1.0"
-description = "Trade bot with module architecture"
+description = "Trade bot with modular architecture"
 readme = "README.md"
 authors = [
     { name = "Nikolai Rudenko" }
